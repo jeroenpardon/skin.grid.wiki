@@ -4,7 +4,7 @@ Even though I enjoy working on Grid greatly, a lot of time and effort is investe
 [ ![Image](https://www.paypalobjects.com/images/shared/paypal-logo-129x32.svg "Donate Link") ](http://bit.ly/2nXuTGN "Grid donation button")
 
 ## Translations
-If you want to contribute by translating reFocus into your language(s), you are more than welcome to.
+If you want to contribute by translating Grid into your language(s), you are more than welcome to.
 
 _Further information on translations to follow_
 
