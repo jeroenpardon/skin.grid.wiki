@@ -9,7 +9,7 @@
 ***
 
 **Features**
-**[General information](Features)**
+**[Features](Features)**
 * [Homescreen](Homescreen)
 * [Menus](Menus)
 * [Artwork](Artwork)
