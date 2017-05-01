@@ -8,7 +8,6 @@
 
 ***
 
-**Features**
 **[Features](Features)**
 * [Homescreen](Homescreen)
 * [Menus](Menus)
