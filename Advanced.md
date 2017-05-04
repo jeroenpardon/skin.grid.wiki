@@ -1,5 +1,6 @@
 ### Backup & Restore
 
+
 **Backup skin settings**
 
 Self explanatory
@@ -14,4 +15,16 @@ Self explanatory
 
 ***
 
-**Enable animated backgrounds**
+### Developer
+
+**Enable debug overlay**
+
+Self explanatory
+
+**Enable debug info**
+
+Self explanatory
+
+**Reload skin**
+
+Self explanatory
