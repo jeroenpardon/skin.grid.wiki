@@ -16,4 +16,4 @@
 * [Homescreen](Homescreen)
 * [Menus](Menus)
 * [Artwork](Artwork)
-* [Advanced](https://github.com/jeroenpardon/skin.grid/wiki/Skin-settings:-Advanced)
+* [Advanced](Skin-settings:-Advanced)
