@@ -16,4 +16,4 @@
 * [Homescreen](Homescreen)
 * [Menus](Menus)
 * [Artwork](Artwork)
-* [Advanced](Skin-settings:%20Advanced)
+* [Advanced](Skin-settings:%20;Advanced)
