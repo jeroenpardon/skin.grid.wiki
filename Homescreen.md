@@ -17,6 +17,6 @@ Self explanatory
 This will show bits of information of your choosing at the bottom of the homescreen. The following options are available:
 * Library Statistics - Current number of movies, tvshows, albums, etc. in your library
 * Recording information - Currently recording programme or enabled recording timers
-* RSS Feed - Kodi's RSS feed, or any you custom feed you have selected
+* RSS Feed - Kodi's RSS feed, or any custom feed you have configured
 * System Info - Logged in user, Device name, IP adress, connection state, uptime
 * Widgets feed - Every first item of any configured widget
