@@ -7,6 +7,7 @@ If you are using an official public release of Grid, these add-ons should be ins
 * [script.skin.helper.widgets](https://github.com/marcelveldt/script.skin.helper.widgets)
 * [script.watchlist](https://github.com/jeroenpardon/script.watchlist)
 * [resource.uisounds.grid](https://github.com/jeroenpardon/resource.uisounds.grid)
+* [script.grab.fanart](https://github.com/robweber/script.grab.fanart)
 
 
 ## Supported add-ons
