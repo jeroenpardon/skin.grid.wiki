@@ -1,3 +1,10 @@
+#### Grid beta testers
+* [BigDaddyRal](https://github.com/bigdaddyral)
+* [FrissonReynald](https://github.com/FrissonReynald)
+* [Slurrrp](https://github.com/Slurrrp)
+* [loggio](https://github.com/loggio)
+* [monkeyboyohyeah](https://github.com/monkeyboyohyeah)
+
 #### Kodi - https://kodi.tv/
 The amazing project without none of this would be possible. Not that it needs an introduction or anything...
 
