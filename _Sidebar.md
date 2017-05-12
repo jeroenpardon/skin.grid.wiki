@@ -1,6 +1,6 @@
 **[General information](https://github.com/jeroenpardon/skin.grid/wiki)**
 * [License & Terms of use](License-&-terms-of-use)
-* [Links & Credits](Links-&-credit)
+* [Links & Credits](Links-&-credits)
 * [Support & Contribute](Support-&-contribute)
 
 ***
