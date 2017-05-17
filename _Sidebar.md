@@ -17,3 +17,4 @@
 * [Menus](Skin-Settings-Menus)
 * [Artwork](Skin-Settings-Artwork)
 * [Advanced](Skin-Settings-Advanced)
+* [Library](Skin-Settings-Library)
