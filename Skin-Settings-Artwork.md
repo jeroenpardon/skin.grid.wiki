@@ -11,7 +11,7 @@
 
 | Setting | Description | 
 |:-------- | :---------- |
-|List view artwork type | Choose the type of artwork used in list view. Available choices are posters, fanart or landscape. When set to landscape fanart will be shown if a lanscape image is not available|
+|List view artwork type | Choose the type of artwork used in list view. Available choices are posters, fanart or landscape. When set to landscape fanart will be shown if no landscape image is available|
 
 
 
