@@ -1,1 +1,0 @@
-Various options to customize the skin colour's.
