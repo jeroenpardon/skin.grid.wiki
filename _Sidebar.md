@@ -14,7 +14,8 @@
 
 **[Features (under construction)](Features)**
 * [General](Skin-Settings-General)
-* [Menus](Skin-Settings-Menus)
 * [Artwork](Skin-Settings-Artwork)
+* [Menus](Skin-Settings-Menus)
+
 * [Advanced](Skin-Settings-Advanced)
 * [Library](Skin-Settings-Library)
