@@ -13,7 +13,7 @@
 ***
 
 **[Features (under construction)](Features)**
-* [Homescreen](Skin-Settings:-General)
+* [Homescreen](Skin-Settings-General)
 * [Menus](Skin-Settings-Menus)
 * [Artwork](Skin-Settings-Artwork)
 * [Advanced](Skin-Settings-Advanced)
