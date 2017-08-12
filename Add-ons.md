@@ -12,10 +12,10 @@ If you are using an official public release of Grid, these add-ons should be ins
 
 ## Supported add-ons
 These add-ons are not required for installation but are needed for certain skin features. You will be prompted to install an add-on when you select such a feature.
-* [script.skin.helper.skinbackup](https://github.com/marcelveldt/script.skin.helper.skinbackup)
-* [script.skin.helper.colorpicker](https://github.com/marcelveldt/script.skin.helper.colorpicker)
-* [script.cinemavision](https://github.com/CinemaVision/script.cinemavision)
-* [script.skin.helper.skinbackup](https://github.com/marcelveldt/script.skin.helper.skinbackup)
-* [script.artwork.downloader](https://github.com/XBMC-Addons/script.artwork.downloader)
+
 * [script.artistslideshow](https://github.com/pkscout/script.artistslideshow)
+* [script.artwork.downloader](https://github.com/XBMC-Addons/script.artwork.downloader)
+* [script.cinemavision](https://github.com/CinemaVision/script.cinemavision)
+* [script.skin.helper.colorpicker](https://github.com/marcelveldt/script.skin.helper.colorpicker)
+* [script.skin.helper.skinbackup](https://github.com/marcelveldt/script.skin.helper.skinbackup)
 * [service.library.data.provider](https://github.com/BigNoid/service.library.data.provider)
