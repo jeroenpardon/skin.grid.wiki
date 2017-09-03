@@ -19,7 +19,7 @@ Grid supports Cyrillic (extended), Greek (extended), Hebrew, Latin (extended) an
 https://img.shields.io/badge/Downloads-Releases-brightgreen.svg?style=flat-square
 )](https://github.com/jeroenpardon/skin.grid/releases) [![forthebadge](
 https://img.shields.io/badge/Downloads-Snapshot-brightgreen.svg?style=flat-square
-)](https://github.com/jeroenpardon/skin.grid/archive/master.zip)
+)](https://github.com/jeroenpardon/skin.grid/archive/master.zip) [![badge-install](https://img.shields.io/badge/Wiki-Install-blue.svg?style=flat-square)](https://github.com/jeroenpardon/skin.grid/wiki/Installation) 
 
 ## License
 [![badge-license](
@@ -40,8 +40,7 @@ More info on the add-ons required and/or supported by Grid can be found [here](h
 ## Support
 [![badge-support](
 https://img.shields.io/badge/Support-Donate-blue.svg?style=flat-square
-)](http://paypal.me/jeroenpardon) [![badge-discussion](https://img.shields.io/badge/Forum-Discussion-blue.svg?style=flat-square)](https://forum.kodi.tv/showthread.php?tid=318152&action=lastpost) [![badge-install](https://img.shields.io/badge/Wiki-Install-blue.svg?style=flat-square)](https://github.com/jeroenpardon/skin.grid/wiki/Installation) 
-[![badge-issues](
+)](http://paypal.me/jeroenpardon) [![badge-discussion](https://img.shields.io/badge/Support-Discussion-blue.svg?style=flat-square)](https://forum.kodi.tv/showthread.php?tid=318152&action=lastpost) [![badge-issues](
 https://img.shields.io/badge/Github-Issues-red.svg?style=flat-square
 )](https://github.com/jeroenpardon/skin.grid/issues)
 
