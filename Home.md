@@ -39,9 +39,9 @@ More info on the add-ons required and/or supported by Grid can be found [here](h
 ## Support
 [![badge-support](
 https://img.shields.io/badge/Support-Donate-blue.svg?style=flat-square
-)](http://paypal.me/jeroenpardon) [![badge-discussion](https://img.shields.io/badge/Forum-discussion-blue.svg?style=flat-square)](https://forum.kodi.tv/showthread.php?tid=318152&action=lastpost) [![badge-install](https://img.shields.io/badge/Wiki-install-blue.svg?style=flat-square)](https://github.com/jeroenpardon/skin.grid/wiki/Installation) 
+)](http://paypal.me/jeroenpardon) [![badge-discussion](https://img.shields.io/badge/Forum-Discussion-blue.svg?style=flat-square)](https://forum.kodi.tv/showthread.php?tid=318152&action=lastpost) [![badge-install](https://img.shields.io/badge/Wiki-Install-blue.svg?style=flat-square)](https://github.com/jeroenpardon/skin.grid/wiki/Installation) 
 [![badge-issues](
-https://img.shields.io/badge/Github-issues-red.svg?style=flat-square
+https://img.shields.io/badge/Github-Issues-red.svg?style=flat-square
 )](https://github.com/jeroenpardon/skin.grid/issues)
 
 If you like Grid and would like to buy me a beer (or coffee), a [donation](http://paypal.me/jeroenpardon) is greatly appreciated.
