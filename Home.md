@@ -1,7 +1,6 @@
 ![Logo](http://imgur.com/GKJck7u.png)
 
-
-[![GitHub issues](https://img.shields.io/github/issues/jeroenpardon/skin.grid.svg?maxAge=60&style=flat-square)](https://github.com/jeroenpardon/skin.grid/issues)
+[![badge-commits](https://img.shields.io/github/commits-since/jeroenpardon/skin.grid/0.9.0.0.svg?style=flat-square)](https://github.com/jeroenpardon/skin.grid/commits/master) [![badge-issues](https://img.shields.io/github/issues-raw/jeroenpardon/skin.grid.svg?maxAge=60&style=flat-square)](https://github.com/jeroenpardon/skin.grid/issues) [![badge-closed](https://img.shields.io/github/issues-closed-raw/jeroenpardon/skin.grid/shields.svg?style=flat-square)](https://github.com/jeroenpardon/skin.grid/issues?q=is%3Aissue+is%3Aclosed)
 
 ## About
 Grid is a graphical user interface for Kodi. The goal for Grid is to provide an elegant and intuitive way of enjoying all the wonderful features that Kodi provides. The design and development focuses on feature quality rather than quantity with a lot of attention spent on the little details that matter.
