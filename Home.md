@@ -1,6 +1,31 @@
 ![Logo](http://imgur.com/GKJck7u.png)
 
-[![GitHub forks](https://img.shields.io/github/forks/badges/shields.svg?style=social&label=Fork)](https://github.com/jeroenpardon/skin.grid)
+[![GitHub issues](https://img.shields.io/github/issues/jeroenpardon/skin.grid.svg?maxAge=60&style=flat-square)](https://github.com/jeroenpardon/skin.grid/issues)
+
+[![forthebadge](https://img.shields.io/badge/forum-discussion-blue.svg?style=flat-square)](https://forum.kodi.tv/showthread.php?tid=318152&action=lastpost)
+
+[![forthebadge](
+https://img.shields.io/badge/downloads-releases-brightgreen.svg?style=flat-square
+)](https://github.com/jeroenpardon/skin.grid/releases)
+
+[![forthebadge](
+https://img.shields.io/badge/downloads-continuous-brightgreen.svg?style=flat-square
+)](https://github.com/jeroenpardon/skin.grid/archive/master.zip)
+
+
+[![forthebadge](
+https://img.shields.io/badge/github-issues-red.svg?style=flat-square
+)](https://github.com/jeroenpardon/skin.grid/archive/master.zip)
+
+[![forthebadge](
+https://img.shields.io/badge/license-cc_by_nc_sa-green.svg?style=flat-square
+)](https://github.com/jeroenpardon/skin.grid/archive/master.zip)
+
+
+
+
+
+
 
 ### About
 Grid is a graphical user interface for Kodi. The goal for Grid is to provide an elegant and intuitive way of enjoying all the wonderful features that Kodi provides. The design and development focuses on feature quality rather than quantity with a lot of attention spent on the little details that matter.
