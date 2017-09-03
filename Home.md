@@ -15,9 +15,9 @@ Grid supports Cyrillic (extended), Greek (extended), Hebrew, Latin (extended) an
 
 ## Download
 [![forthebadge](
-https://img.shields.io/badge/downloads-releases-brightgreen.svg?style=flat-square
+https://img.shields.io/badge/Downloads-Releases-brightgreen.svg?style=flat-square
 )](https://github.com/jeroenpardon/skin.grid/releases) [![forthebadge](
-https://img.shields.io/badge/downloads-continuous-brightgreen.svg?style=flat-square
+https://img.shields.io/badge/Downloads-Snapshot-brightgreen.svg?style=flat-square
 )](https://github.com/jeroenpardon/skin.grid/archive/master.zip)
 
 ## License
