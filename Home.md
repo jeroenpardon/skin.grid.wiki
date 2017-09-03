@@ -43,5 +43,8 @@ https://img.shields.io/badge/Github-Issues-red.svg?style=flat-square
 
 If you like Grid and would like to buy me a beer (or coffee), a [donation](http://paypal.me/jeroenpardon) is greatly appreciated.
 
+## Geeky stats
+[![badge-commits](https://img.shields.io/github/commits-since/jeroenpardon/skin.grid/0.9.0.0.svg?style=flat-square)](https://github.com/jeroenpardon/skin.grid/commits/master) [![badge-issues](https://img.shields.io/github/issues-raw/jeroenpardon/skin.grid.svg?maxAge=60&style=flat-square)](https://github.com/jeroenpardon/skin.grid/issues) [![badge-closed](https://img.shields.io/github/issues-closed-raw/jeroenpardon/skin.grid/shields.svg?style=flat-square)](https://github.com/jeroenpardon/skin.grid/issues?q=is%3Aissue+is%3Aclosed)
+
 ## Links
 [Kodi](http://www.kodi.tv/)
