@@ -19,3 +19,4 @@ These add-ons are not required for installation but are needed for certain skin 
 * [script.skin.helper.colorpicker](https://github.com/marcelveldt/script.skin.helper.colorpicker)
 * [script.skin.helper.skinbackup](https://github.com/marcelveldt/script.skin.helper.skinbackup)
 * [service.library.data.provider](https://github.com/BigNoid/service.library.data.provider)
+* [script.tv.show.next.aired](https://github.com/marcelveldt/script.tv.show.next.aired)
