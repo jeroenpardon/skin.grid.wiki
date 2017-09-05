@@ -1,5 +1,5 @@
 ## Required add-ons
-These add-ons are required by Grid. If you are missing one or more, Kodi will display a "Dependencies not met" error message. It is also possible you do not have the minimum required version of one of these add-ons. 
+These add-ons are required by Grid. If you are missing one or more, Kodi will display a "Dependencies not met" error message when attempting to install. It is also possible you do not have the minimum required version of one of these add-ons. 
 If you are using an official public release of Grid, these add-ons should be installed automatically by Kodi If you are manually installing Grid from Github, you may need to install one or more of these add-ons. Below is where you can find them.
 
 * [resource.uisounds.grid](https://github.com/jeroenpardon/resource.uisounds.grid)
