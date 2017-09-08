@@ -12,7 +12,7 @@
 
 
 #### Kodi - https://kodi.tv/
-The amazing project without none of this would be possible. Not that it needs an introduction or anything...
+The project without none of this would be possible. Not that it needs an introduction or anything...
 
 ***
 
@@ -22,7 +22,7 @@ I have been using this amazing code editor for many years now, nothing comes clo
 ***
 
 #### KodiDevKit - https://github.com/phil65/KodiDevKit
-If you're thinking of creating your own skin for Kodi (or if yo already are) and use SublimeText (you really should) then you want this, period.
+If you're thinking of creating your own skin for Kodi (or if you already are) and use SublimeText (you really should) then you want this.
 
 ***
 
