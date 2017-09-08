@@ -10,9 +10,27 @@ No, there isn't and there never will be. There is an indicator if the item is un
 
 <br>
 
+> Can you make the main menu items in the vertical menu not open the submenu first?
+
+No, that is not the way the menu works or can work. Any main menu item that has one or more submenu items will open the submenu first so you can get to it if needed. Press the main menu item one more time to open whatever the main menu's target is set at. Any main menu item without one or more submenu items will open the main menu item's target right away.
+
+<br>
+
+> In that case, can you make the submenu open by pressing left? Then the main menu can open it's target right away
+
+Aside from the fact that the vertical menu would have to be rewritten completely, this is not something I'll consider. There is nothing intuitive about pressing left to open a menu (on the right hand side even). In an application unfamiliar to someone the first instinctive thing is to press / click / tap the button, menu or any other control. Not moving or swiping to the left. Other than that opening a submenu is faster than when having to perform two different keypresses. And double clicking something isn't exactly unheard of in UX...
+
+<br>
+
 > Will you add discarts ?
 
-No, I find them incredibly tacky. Presenting digital media as physical media is just silly. Make it an option!? Still no.
+No, I find them incredibly tacky. Presenting digital media as physical media is just silly.
+
+<br>
+
+> Make it an option!?
+
+Still no.
 
 <br>
 
