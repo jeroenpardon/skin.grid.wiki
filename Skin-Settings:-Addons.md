@@ -1,1 +1,0 @@
-Shows a list of required and / or supported add-ons. From here you can also enter the settings for each installed add-on or install the supported add-on.
