@@ -1,4 +1,4 @@
-![Logo](http://imgur.com/GKJck7u.png)
+![Logo](https://i.imgur.com/3mYF6v1.png)
 
 * [About](#About)
 * [Compatibility](#Compatibility)
