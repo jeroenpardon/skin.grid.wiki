@@ -1,6 +1,13 @@
 ![Logo](https://i.imgur.com/xso3iF3.png)
 
-[ABOUT](#About) | [COMPATIBILITY](#Compatibility) | [LANGUAGE SUPPORT](#Language) | [DOWNLOAD](#Download) | [LICENSE](#License) | [ADDONS](#Add-ons) | [SUPPORT](#Support) | [STATS](#Stats)
+* [About](#About)
+* [Compatibility](#Compatibility)
+* [Language Support](#Language)
+* [Download](#Download)
+* [License & Terms of use](#License)
+* [Add-ons](#Add-ons)
+* [Support](#Support)
+* [Stats](#Stats)
 
 <a name="About"></a>
 ## About
