@@ -1,3 +1,4 @@
+<a name="Top"></a>
 ![Logo](https://i.imgur.com/3mYF6v1.png)
 
 * [About](#About)
@@ -7,6 +8,8 @@
 * [License & Terms of use](#License)
 * [Add-ons](#Add-ons)
 * [Support](#Support)
+* [Credits](#Credits)
+* [FAQ](#FAQ)
 * [Stats](#Stats)
 
 <a name="About"></a>
@@ -15,7 +18,7 @@ Grid is a graphical user interface for Kodi. The goal for Grid is to provide an 
 
 <a name="Compatibility"></a>
 ## Compatibility
-Currently Grid is compatible with Kodi 17 Krypton only. A branch is available for Kodi 18 Leia, but it is to be considered incomplete and unstable. Please do not report issues encountered on the Kodi 18 Leia version. 
+Currently Grid is compatible with Kodi 17 Krypton only. A branch is available for Kodi 18 Leia, but it is to be considered incomplete and unstable. Please do not report issues encountered on the Kodi 18 Leia version.
 
 <a name="Language"></a>
 ## Language support
@@ -89,9 +92,49 @@ Even though I enjoy working on Grid greatly, a lot of time and effort is investe
 **Translations**
 If you want to contribute by translating Grid into your language(s), you are more than welcome to. Join a language team or add a new language at Grid's Transifex [project page](https://www.transifex.com/grid)
 
-**Thank you**
-You would be surprised how much a simple "thank you" can do. Just knowing other people enjoy something you put so much into is really satisfying. Send me a picture of your setup running Grid :)
+<a name="Credits"></a>
+## Credits
+
+**Grid beta testers**
+
+[BigDaddyRal](https://github.com/bigdaddyral), [FrissonReynald](https://github.com/FrissonReynald), [Slurrrp](https://github.com/Slurrrp), [loggio](https://github.com/loggio), [monkeyboyohyeah](https://github.com/monkeyboyohyeah), [KOKONUTCREME](https://github.com/KOKONUTCREME), [lstar337](https://github.com/lstar337)
+
+<a name="FAQ"></a>
+## Frequently asked questions
+> When installing, I get an error message saying "dependencies not met"
+
+The cause for this is **always** one or more of the [required add-ons](https://github.com/jeroenpardon/skin.grid/wiki#add-ons) not being installed on your system, or you're using a different (outdated) version of one or more of these add-ons. Make sure your add-ons are all updated.
+
+> I only see unwatched status indicators. Is there an option to display watched status indicators as well?
+
+No, there isn't and there never will be. There is an indicator if the item is unwatched or when it's partly watched. If there is no indicator, the item is not watched. I find this obvious and logical, and thus feel there is no added value in placing an indicator on files that have been watched. If you are reading a book, you place a bookmark where you stopped reading. You don't put a bookmark on every page you've read so far.
+
+> Can you make the main menu items in the vertical menu not open the submenu first?
+
+No, that is not the way the menu works or can work. Any main menu item that has one or more submenu items will open the submenu first so you can get to it if needed. Press the main menu item one more time to open whatever the main menu's target is set at. Any main menu item without one or more submenu items will open the main menu item's target right away.
+
+> In that case, can you make the submenu open by pressing left? Then the main menu can open it's target right away
+
+Aside from the fact that the vertical menu would have to be rewritten completely, this is not something I'll consider. There is nothing intuitive about pressing left to open a menu (on the right hand side even). In an application unfamiliar to someone the first instinctive thing is to press / click / tap the button, menu or any other control. Not moving or swiping to the left. Other than that opening a submenu is faster than when having to perform two different keypresses. And double clicking something isn't exactly unheard of in UX...
+
+> Will you add discarts ?
+
+No, I find them incredibly tacky. Presenting digital media as physical media is just silly.
+
+> Make it an option!?
+
+Still no.
+
+> Can you add feature X or Y?
+
+Maybe. But don't get mad when I don't. As much as I hope people will enjoy using Grid, development is also driven by my own preferences. Also, please note that "because other skins have this feature too" is not a good reason for me to add it to Grid.
+
+> But if you don't want the features, why not just make it optional?
+
+'Just make it an option' is short for 'I can't make design decisions'. It pollutes the UI and focus of the skin. Grid is not and will never be a swiss army knife type of skin. Apart from that, I just have no motivation to add features I wouldn't ever use myself.
 
 <a name="Stats"></a>
 ## Geeky stats
 [![badge-commits](https://img.shields.io/github/commits-since/jeroenpardon/skin.grid/0.9.0.0.svg?style=flat-square)](https://github.com/jeroenpardon/skin.grid/commits/master) [![badge-issues](https://img.shields.io/github/issues-raw/jeroenpardon/skin.grid.svg?maxAge=60&style=flat-square)](https://github.com/jeroenpardon/skin.grid/issues) [![badge-closed](https://img.shields.io/github/issues-closed-raw/jeroenpardon/skin.grid/shields.svg?style=flat-square)](https://github.com/jeroenpardon/skin.grid/issues?q=is%3Aissue+is%3Aclosed)
+
+[**Back to top**](#Top)
