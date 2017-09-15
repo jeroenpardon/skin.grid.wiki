@@ -1,16 +1,9 @@
 <a name="Top"></a>
 ![Logo](https://i.imgur.com/3mYF6v1.png)
 
-* [About](#About)
-* [Compatibility](#Compatibility)
-* [Language Support](#Language)
-* [Download](#Download)
-* [License & Terms of use](#License)
-* [Add-ons](#Add-ons)
-* [Support](#Support)
-* [Credits](#Credits)
-* [FAQ](#FAQ)
-* [Stats](#Stats)
+[About](#About) | [Compatibility](#Compatibility) | [Language Support](#Language) | [Download](#Download) |
+ [License](#License) | [Add-ons](#Add-ons) | [Support](#Support) | [Credits](#Credits)
+[FAQ](#FAQ) | [Stats](#Stats)
 
 <a name="About"></a>
 ## About
