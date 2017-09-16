@@ -94,6 +94,7 @@ These add-ons are not required for installation but are needed for certain skin 
 **Donations**
 Even though I enjoy working on Grid greatly, a lot of time and effort is invested in it's development. If you enjoy my work and would like to buy me a beer to show your appreciation, any donation is appreciated greatly.
 
+[![Image](https://www.paypalobjects.com/images/shared/paypal-logo-129x32.svg "Donate Link") ](http://bit.ly/2nXuTGN "Grid donation button")
 <a name="Translations"></a>
 
 **Translations**
