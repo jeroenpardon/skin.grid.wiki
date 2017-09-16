@@ -1,5 +1,5 @@
 <a name="Top"></a>
-![Logo](https://i.imgur.com/3mYF6v1.png)
+![Logo](https://imgur.com/FXimeI1.png)
 
 [About](#About) | [Compatibility](#Compatibility) | [Language Support](#Language) | [Download](#Download) |
  [License](#License) | [Add-ons](#Add-ons) | [Support](#Support) | [Credits](#Credits)
