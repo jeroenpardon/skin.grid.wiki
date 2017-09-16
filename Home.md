@@ -93,6 +93,7 @@ Even though I enjoy working on Grid greatly, a lot of time and effort is investe
 [![Image](https://www.paypalobjects.com/images/shared/paypal-logo-129x32.svg "Donate Link") ](http://bit.ly/2nXuTGN "Grid donation button")
 <a name="Translations"></a>
 
+<a name="Translations"></a>
 **Translations**
 If you want to contribute by translating Grid into your language(s), you are more than welcome to. Join a language team or add a new language at Grid's Transifex [project page](https://www.transifex.com/grid)
 
@@ -107,7 +108,7 @@ If you want to contribute by translating Grid into your language(s), you are mor
 ## Frequently asked questions
 > When installing, I get an error message saying "dependencies not met"
 
-The cause for this is **always** one or more of the [required add-ons](https://github.com/jeroenpardon/skin.grid/wiki#add-ons) not being installed on your system, or you're using a different (outdated) version of one or more of these add-ons. Make sure your add-ons are all updated.
+The cause for this is **always** one or more of the [required add-ons](#Add-ons) not being installed on your system, or you're using a different (outdated) version of one or more of these add-ons. Make sure your add-ons are all updated.
 
 > I only see unwatched status indicators. Is there an option to display watched status indicators as well?
 
