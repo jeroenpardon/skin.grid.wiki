@@ -51,6 +51,10 @@ After you have downloaded [this zip file](https://github.com/jeroenpardon/skin.g
 ## License
 This software is licensed under a [Attribution-NonCommercial-ShareAlike 3.0 Unported](http://creativecommons.org/licenses/by-nc-sa/3.0/) license
 
+[![badge-license](
+https://img.shields.io/badge/License-CC_BY--NC--SA-orange.svg?style=flat-square
+)](http://creativecommons.org/licenses/by-nc-sa/3.0/)
+
 excerpt:
 "NonCommercial — You may *not* use the material for commercial purposes."
 
