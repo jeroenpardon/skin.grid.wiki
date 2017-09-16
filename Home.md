@@ -104,7 +104,13 @@ If you want to contribute by translating Grid into your language(s), you are mor
 
 **Grid beta testers**
 
-[BigDaddyRal](https://github.com/bigdaddyral), [FrissonReynald](https://github.com/FrissonReynald), [Slurrrp](https://github.com/Slurrrp), [loggio](https://github.com/loggio), [monkeyboyohyeah](https://github.com/monkeyboyohyeah), [KOKONUTCREME](https://github.com/KOKONUTCREME), [lstar337](https://github.com/lstar337)
+- [BigDaddyRal](https://github.com/bigdaddyral)
+- [FrissonReynald](https://github.com/FrissonReynald)
+- [Slurrrp](https://github.com/Slurrrp)
+- [loggio](https://github.com/loggio)
+- [monkeyboyohyeah](https://github.com/monkeyboyohyeah)
+- [KOKONUTCREME](https://github.com/KOKONUTCREME)
+- [lstar337](https://github.com/lstar337)
 
 <a name="FAQ"></a>
 ## Frequently asked questions
