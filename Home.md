@@ -40,7 +40,7 @@ Official, stable releases of Grid can be installed through the official Kodi rep
 
 **Beta releases**
 
-These are released on a regular basis when preparing for an official release. While they are checked before upload, these builds are still to be considered as unstable. You can get these builds by installing my repository add-on, which can be downloaded [here](https://gitlab.com/jeroenpardon/repository.jeroen). Please refer to [this guide](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files) if you don't know how to manually install add-ons in Kodi. Depending on your Kodi settings any updated will either be installed automatically, or you will be notified when a new update is available for install.
+These are released on a regular basis when preparing for an official release. While they are checked before upload, these builds are still to be considered as unstable. You can get these builds by installing my repository add-on, which can be downloaded [here](https://gitlab.com/jeroenpardon/repository.jeroen). Please refer to [this guide](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files) if you don't know how to manually install add-ons in Kodi. Depending on your Kodi settings future updates to Grid will now be installed automatically, or you will be notified of the update.
 
 **Snapshot builds**
 
