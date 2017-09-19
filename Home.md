@@ -1,7 +1,7 @@
 <a name="Top"></a>
 ![Logo](https://i.imgur.com/qzsfvEO.png)
 
-[About](#About) | [License](#License) | [Compatibility](#Compatibility) | [Language Support](#Language) | [Download](#Download) | [Add-ons](#Add-ons) | [Support](#Support) | [Credits](#Credits) | [FAQ](#FAQ) | [Stats](#Stats)
+[About](#About) | [License](#License) | [Compatibility](#Compatibility) | [Language Support](#Language) | [Download](#Download) | [Add-ons](#Add-ons) | [Support](#Support) | [Credits](#Credits) | [Questions](#Questions) | [FAQ](#FAQ) | [Stats](#Stats)
 
 <a name="About"></a>
 ## About
@@ -104,6 +104,10 @@ Even though I enjoy working on Grid greatly, a lot of time and effort is investe
 - [monkeyboyohyeah](https://github.com/monkeyboyohyeah)
 - [KOKONUTCREME](https://github.com/KOKONUTCREME)
 - [lstar337](https://github.com/lstar337)
+
+<a name="Questions"></a>
+## Questions and issues
+The Github [issue tracker](https://github.com/jeroenpardon/skin.grid/issues) is only for bug reports and feature requests. Anything else should be posted in the Grid subforum on Kodi's community forum.
 
 <a name="FAQ"></a>
 ## Frequently asked questions
